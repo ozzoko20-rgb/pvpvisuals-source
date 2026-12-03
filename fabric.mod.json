@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "pvpvisuals",
+  "version": "${version}",
+  "name": "25663Visualss",
+  "description": "PvP visuals + in-game account switcher. Open menu: Right Shift.",
+  "authors": ["you"],
+  "environment": "client",
+  "entrypoints": { "client": ["dev.pvp.visuals.PvpVisualsClient"] },
+  "mixins": ["pvpvisuals.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
